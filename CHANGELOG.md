@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.75.1 (2025-11-30)
+
+Full Changelog: [v0.75.0...v0.75.1](https://github.com/anthropics/anthropic-sdk-python/compare/v0.75.0...v0.75.1)
+
+### Chores
+
+* fix docstring ([51fca79](https://github.com/anthropics/anthropic-sdk-python/commit/51fca7942b4e74e1357fb72828e8e39a8b8eea6a))
+* update uv.lock ([746ac05](https://github.com/anthropics/anthropic-sdk-python/commit/746ac05cbb18c7d596a381e2fe89d0ee3e4e94b9))
+
 ## 0.75.0 (2025-11-24)
 
 Full Changelog: [v0.74.1...v0.75.0](https://github.com/anthropics/anthropic-sdk-python/compare/v0.74.1...v0.75.0)
